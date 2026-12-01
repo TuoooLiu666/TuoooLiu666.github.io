@@ -54,4 +54,4 @@ Past & current metabolomics analyses with the FFCCS are listed below:
 - **Smoke exposure**, **Metabolomics**: Metabolic effects of wood smoke: evidence from in vivo and in vitro in reference to firefighters
   - Integrate metabolomics analyses on mouse model and lung cell model to study the smoke effects, in relation to firefighters' fireground exposure
   - Develope a translational framework for the integration of animal model and cell model
-  - Manuscript under development {% cite Hellinger_2026 %}
+  - Co-lead a Mmanuscrip published with _Environment International_ {% cite Hellinger_2026 %}
