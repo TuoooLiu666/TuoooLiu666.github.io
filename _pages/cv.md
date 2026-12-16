@@ -4,7 +4,7 @@ permalink: /cv/
 title: cv
 nav: true
 nav_order: 5
-cv_pdf: LT-CV-2025.pdf # you can also use external links here
+cv_pdf: LTs-CV.pdf # you can also use external links here
 description:
 toc:
   sidebar: left
