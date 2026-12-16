@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Tuo Liu",
-    "label": "Research Scientist",
+    "label": "Researcher",
     "image": "",
     "email": "tuoooliu@arizona.edu",
     "phone": "(626) 764-5802",
@@ -63,8 +63,8 @@
       "location": "Tucson, US",
       "position": "Volunteer/Graduate Orientation",
       "url": "https://publichealth.arizona.edu/",
-      "startDate": "2023-08-20",
-      "endDate": "2024-08-20",
+      "startDate": "2023-08",
+      "endDate": "2024-12",
       "summary": "Reception for incoming graduate students.",
       "highlights": ["Orientation"]
     }
@@ -222,8 +222,8 @@
       "url": "https://azheroes.arizona.edu/"
     },
         {
-      "name": "BoneHealth Across the Life Course",
-      "summary": " ALife-Course View of Bone Health Through Bone Mineral Density: Metabolomic Insights in Adolescents, Young Adults, and Older Adults;Per-and Polyfluoroalkyl Substances (PFAS) and Bone Health in an Aging Hispanic Population",
+      "name": "Bone Health Across the Life Course",
+      "summary": " A Life-Course View of Bone Health Through Bone Mineral Density: Metabolomic Insights in Adolescents, Young Adults, and Older Adults;Per-and Polyfluoroalkyl Substances (PFAS) and Bone Health in an Aging Hispanic Population",
       "highlights": ["Bone health", "BMD", "PFAS", "Metabolomics", "Life-course"],
       "startDate": "2025-06-15",
       "endDate": "2026-12-15"
