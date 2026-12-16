@@ -193,6 +193,11 @@
       "icon": "fa-solid fa-tag",
       "keywords": ["Metabolomics", "Proteomics", "Epigenetics"]
     },
+        {
+      "name": "Cancer/molecular epidemiology",
+      "icon": "fa-solid fa-tag",
+      "keywords": ["Vulnerable population", "Cancer prevention", "Cancer omics"]
+    },
     {
       "name": "Others",
       "icon": "fa-solid fa-tag",
@@ -215,6 +220,13 @@
       "startDate": "2022-08-01",
       "endDate": "2025-05-15",
       "url": "https://azheroes.arizona.edu/"
+    },
+        {
+      "name": "BoneHealth Across the Life Course",
+      "summary": " ALife-Course View of Bone Health Through Bone Mineral Density: Metabolomic Insights in Adolescents, Young Adults, and Older Adults;Per-and Polyfluoroalkyl Substances (PFAS) and Bone Health in an Aging Hispanic Population",
+      "highlights": ["Bone health", "BMD", "PFAS", "Metabolomics", "Life-course"],
+      "startDate": "2025-06-15",
+      "endDate": "2026-12-15"
     }
   ],
   "references": [
